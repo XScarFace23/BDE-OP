@@ -1,0 +1,15 @@
+{
+  "ontology": true,
+  "graph": true,
+  "model_context": true,
+  "uncertainty": true,
+  "multiple_mappings": true,
+  "check_explanations": false,
+  "max_candidates": 4,
+  "max_alignments": 3,
+  "max_states": 20000,
+  "timeout_seconds": 3.0,
+  "similarity_threshold": 0.88,
+  "max_evidence_items": 12,
+  "max_evidence_tokens": 768
+}

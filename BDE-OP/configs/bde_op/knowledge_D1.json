@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "protocol": "D1",
+  "description": "Only approved, process-revision-scoped entries may be added. Empty curated concepts/rules are intentional. Explicit model-local instances are extracted separately from BPMN.",
+  "concepts": [],
+  "constraints": []
+}

@@ -1,0 +1,6 @@
+{
+  "ontology": false,
+  "graph": true,
+  "model_context": false,
+  "max_evidence_tokens": 768
+}

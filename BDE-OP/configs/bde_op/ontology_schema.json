@@ -1,0 +1,16 @@
+{
+  "version": "bde-op-local-ontology-v1",
+  "description": "Shared semantic types; instances are scoped to one source, original model and content revision. Associations and prose do not imply order, causality, object state or execution permissions.",
+  "classes": ["Activity", "Lane", "Participant", "BusinessObject", "Documentation", "Annotation", "GlossaryReference"],
+  "relations": {
+    "in_lane": {"domain": "Activity", "range": "Lane", "meaning": "The source model places this activity in this lane."},
+    "in_participant": {"domain": "Activity", "range": "Participant", "meaning": "The source model places this activity within this participant."},
+    "associated_object": {"domain": "Activity", "range": "BusinessObject", "meaning": "An explicit model association connects this activity and object; no state or order is inferred."},
+    "has_documentation": {"domain": "Activity", "range": "Documentation", "meaning": "Source documentation attached to this activity; prose is not an executable rule."},
+    "has_annotation": {"domain": "Activity", "range": "Annotation", "meaning": "An explicit association connects this activity to this annotation."},
+    "glossary_reference": {"domain": "Activity", "range": "GlossaryReference", "meaning": "An unresolved source glossary identifier; no external definition has been fetched."}
+  },
+  "constraint_kinds": {
+    "requires_before": {"scope": "trace", "meaning": "Each identified occurrence of the after concept requires an earlier occurrence of the before concept in this complete trace. Only explicitly reviewed trace-wide rules are supported."}
+  }
+}

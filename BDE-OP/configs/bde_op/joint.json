@@ -1,0 +1,17 @@
+{
+  "method": "bde_op_v1",
+  "ontology": true,
+  "graph": true,
+  "model_context": true,
+  "reviewed_aliases": true,
+  "local_rules": true,
+  "lexical_candidates": false,
+  "uncertainty": true,
+  "multiple_mappings": true,
+  "max_candidates": 4,
+  "max_alignments": 3,
+  "max_states": 20000,
+  "timeout_seconds": 3.0,
+  "max_evidence_items": 12,
+  "max_evidence_tokens": 768
+}

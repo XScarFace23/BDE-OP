@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "protocol": "D2",
+  "description": "D2 knowledge has its own training boundary. Do not copy D1/test-derived assertions without reviewing their source and permitted scope.",
+  "concepts": [],
+  "constraints": []
+}

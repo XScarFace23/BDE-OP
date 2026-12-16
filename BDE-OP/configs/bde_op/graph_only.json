@@ -1,0 +1,10 @@
+{
+  "method": "bde_op_v1",
+  "ontology": false,
+  "graph": true,
+  "model_context": false,
+  "reviewed_aliases": false,
+  "local_rules": false,
+  "lexical_candidates": false,
+  "max_evidence_tokens": 768
+}
