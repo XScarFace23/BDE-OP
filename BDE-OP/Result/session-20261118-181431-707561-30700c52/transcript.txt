@@ -1,0 +1,25 @@
+BDE-OP 真实终端会话 | 2026-11-18T18:14:31.707+08:00
+协议：D1；流程来源样本编号：5088
+轨迹来源：custom_trace
+完整轨迹：[Add personal data,Procure work equipment,Select necessary work equipment,Set up access rights hardware and software]
+此记录是交互演示，不计入正式检测指标或 ROUGE。
+
+用户：
+In the following business process trace, each executed activity is separated by a comma: [Add personal data,Procure work equipment,Select necessary work equipment,Set up access rights hardware and software]. Is this trace normal or anomalous?
+
+BDE-OP：
+The trace is anomalous.
+
+用户：
+why
+
+BDE-OP：
+The trace is anomalous.
+The activity 'Select necessary work equipment' is executed too late, it should be executed before 'Procure work equipment'.
+
+用户：
+⟨Add personal data, Select necessary work equipment, Procure work equipment, Set up access rights hardware and software⟩
+
+BDE-OP：
+The trace is normal.
+

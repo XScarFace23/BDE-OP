@@ -1,0 +1,12 @@
+BDE-OP 真实终端会话 | 2026-12-01T22:04:29.981+08:00
+协议：D1；流程来源样本编号：5088
+轨迹来源：custom_trace
+完整轨迹：[add personal data,select necessary work equipment,Procure work equipment,set up access rights hardware and software]
+此记录是交互演示，不计入正式检测指标或 ROUGE。
+
+用户：
+In the following business process trace, each executed activity is separated by a comma: [add personal data,select necessary work equipment,Procure work equipment,set up access rights hardware and software]. Is this trace normal or anomalous?
+
+BDE-OP：
+The trace is normal.
+
